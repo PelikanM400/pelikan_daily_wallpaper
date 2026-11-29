@@ -1,12 +1,12 @@
 {
   "schema": "paperdrop-manifest",
   "schema_version": 1,
-  "image_url": "https://www.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg",
-  "sha256": "a6722c66179390c3e706c8f65df95b74a74b550bece20ec5c477cdafea95b188",
-  "date": "2026-11-29",
-  "published_at": "2026-11-29T00:00:00+08:00",
+  "image_url": "https://www.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg",
+  "sha256": "2bf04fd05a34a5ba9c97684c437a4e927081d5e84b267f5c6652245a19e2cb5e",
+  "date": "2026-11-30",
+  "published_at": "2026-11-30T00:00:00+08:00",
   "timezone": "Asia/Shanghai",
-  "size_bytes": 3566458,
+  "size_bytes": 3742421,
   "width": 3840,
   "height": 2160,
   "credit": "Bing Daily Wallpaper © Microsoft；此处仅存放公开链接，用于个人桌面壁纸"
