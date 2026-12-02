@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-02",
-  "published_at": "2026-12-02T04:30:47+08:00",
+  "date": "2026-12-03",
+  "published_at": "2026-12-03T04:30:48+08:00",
   "timezone": "Asia/Shanghai",
-  "photo_id": "-4F1rjgDWIk",
-  "image_url": "https://raw.githubusercontent.com/PelikanM400/pelikan_daily_wallpaper/4f9a91bb994e0c766f5c2dfe8adb454cf02e116e/desk.jpg",
-  "sha256": "09e509e82c70c40990f41fc1f5160c3145d5542b81b5fa845c61b7fe5da45d4d",
-  "width": 7087,
-  "height": 4724,
-  "size_bytes": 2921870,
-  "source_photo_url": "https://unsplash.com/photos/-4F1rjgDWIk"
+  "photo_id": "xnuGgz0ctks",
+  "image_url": "https://raw.githubusercontent.com/PelikanM400/pelikan_daily_wallpaper/77403f1fd0cfd611e8135c164405a76b543f318f/desk.jpg",
+  "sha256": "e640f229121b5da27d0456bd560f48d17b845c222c7acd8c4f1509378cccd979",
+  "width": 6000,
+  "height": 4000,
+  "size_bytes": 4112830,
+  "source_photo_url": "https://unsplash.com/photos/xnuGgz0ctks"
 }
