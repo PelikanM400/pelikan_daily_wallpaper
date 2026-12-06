@@ -1,12 +1,12 @@
 {
   "schema": "paperdrop-manifest",
   "schema_version": 1,
-  "image_url": "https://www.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg",
-  "sha256": "c897d184e26b2af428723a333150d18c6232f12bf279c2c25474b6186b1d1421",
-  "date": "2026-12-06",
-  "published_at": "2026-12-06T00:00:00+08:00",
+  "image_url": "https://www.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg",
+  "sha256": "dd5c3ba8fa60ad2ae8729a00adbbd0de16ea7f606b22391e4c48622d2a40a3fa",
+  "date": "2026-12-07",
+  "published_at": "2026-12-07T00:00:00+08:00",
   "timezone": "Asia/Shanghai",
-  "size_bytes": 3698508,
+  "size_bytes": 3741157,
   "width": 3840,
   "height": 2160,
   "credit": "Bing Daily Wallpaper © Microsoft；此处仅存放公开链接，用于个人桌面壁纸"
