@@ -1,12 +1,12 @@
 {
   "schema": "paperdrop-manifest",
   "schema_version": 1,
-  "image_url": "https://www.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_UHD.jpg",
-  "sha256": "b2adb9428e215570e684fed58eed63b9dc49ae6b8b87b05b192bd645d8ffb862",
-  "date": "2026-12-09",
-  "published_at": "2026-12-09T00:00:00+08:00",
+  "image_url": "https://www.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg",
+  "sha256": "90509b88ee232e65df12c7e276601b69b7359aa6b433319d5caa9a6ca23b19ee",
+  "date": "2026-12-10",
+  "published_at": "2026-12-10T00:00:00+08:00",
   "timezone": "Asia/Shanghai",
-  "size_bytes": 3683472,
+  "size_bytes": 3681471,
   "width": 3840,
   "height": 2160,
   "credit": "Bing Daily Wallpaper © Microsoft；此处仅存放公开链接，用于个人桌面壁纸"
