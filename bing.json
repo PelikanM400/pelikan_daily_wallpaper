@@ -1,12 +1,12 @@
 {
   "schema": "paperdrop-manifest",
   "schema_version": 1,
-  "image_url": "https://www.bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg",
-  "sha256": "2da6e2d6c308c07f365e389f65fa24f517dd5b0242947511494383fcf73042a1",
-  "date": "2026-12-16",
-  "published_at": "2026-12-16T00:00:00+08:00",
+  "image_url": "https://www.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg",
+  "sha256": "5d1d6e3bd71f103f6a81db7a0e95472e6fe955e3887ebc14cbc966f1b01c1bf3",
+  "date": "2026-12-17",
+  "published_at": "2026-12-17T00:00:00+08:00",
   "timezone": "Asia/Shanghai",
-  "size_bytes": 3572313,
+  "size_bytes": 3687083,
   "width": 3840,
   "height": 2160,
   "credit": "Bing Daily Wallpaper © Microsoft；此处仅存放公开链接，用于个人桌面壁纸"
