@@ -1,12 +1,12 @@
 {
   "schema": "paperdrop-manifest",
   "schema_version": 1,
-  "image_url": "https://www.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_UHD.jpg",
-  "sha256": "c4af4b1857f7490271de4e9914ab3f94d8b19c3e66ca8d441edc8f280a39d635",
-  "date": "2026-12-23",
-  "published_at": "2026-12-23T00:00:00+08:00",
+  "image_url": "https://www.bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_UHD.jpg",
+  "sha256": "941c5fa73c729832e9298b9b918de7648be19ad5840d601511e344d31b0f5169",
+  "date": "2026-12-24",
+  "published_at": "2026-12-24T00:00:00+08:00",
   "timezone": "Asia/Shanghai",
-  "size_bytes": 3628302,
+  "size_bytes": 3639680,
   "width": 3840,
   "height": 2160,
   "credit": "Bing Daily Wallpaper © Microsoft；此处仅存放公开链接，用于个人桌面壁纸"
