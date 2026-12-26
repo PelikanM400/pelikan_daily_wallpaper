@@ -1,12 +1,12 @@
 {
   "schema": "paperdrop-manifest",
   "schema_version": 1,
-  "image_url": "https://www.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_UHD.jpg",
-  "sha256": "c4a0f57a1d12db32a3fb303a21c170d3254e0b0a5dbedc94f4689be7f8e2816e",
-  "date": "2026-12-26",
-  "published_at": "2026-12-26T00:00:00+08:00",
+  "image_url": "https://www.bing.com/th?id=OHR.DerbyshireSnow_EN-US7703222038_UHD.jpg",
+  "sha256": "04e0b4900880c18d2dd1d5c23db0c1d5d0020bb124f2e7f727f2170f7e83ea05",
+  "date": "2026-12-27",
+  "published_at": "2026-12-27T00:00:00+08:00",
   "timezone": "Asia/Shanghai",
-  "size_bytes": 3762019,
+  "size_bytes": 3670570,
   "width": 3840,
   "height": 2160,
   "credit": "Bing Daily Wallpaper © Microsoft；此处仅存放公开链接，用于个人桌面壁纸"
