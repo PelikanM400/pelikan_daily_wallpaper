@@ -1,12 +1,12 @@
 {
   "schema": "paperdrop-manifest",
   "schema_version": 1,
-  "image_url": "https://www.bing.com/th?id=OHR.GreenlandAurora_EN-US2568210084_UHD.jpg",
-  "sha256": "4fec00ffbf76c20f7e24ee1245f6b8b9d321d2a91a568adda90f9dc327daa092",
-  "date": "2026-12-28",
-  "published_at": "2026-12-28T00:00:00+08:00",
+  "image_url": "https://www.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_UHD.jpg",
+  "sha256": "774b71ef0974f429ecc5abbf1bf63bcb8cdb0ede63749a1a5dd992d5297e436e",
+  "date": "2026-12-29",
+  "published_at": "2026-12-29T00:00:00+08:00",
   "timezone": "Asia/Shanghai",
-  "size_bytes": 3765481,
+  "size_bytes": 3671663,
   "width": 3840,
   "height": 2160,
   "credit": "Bing Daily Wallpaper © Microsoft；此处仅存放公开链接，用于个人桌面壁纸"
