@@ -1,12 +1,12 @@
 {
   "schema": "paperdrop-manifest",
   "schema_version": 1,
-  "image_url": "https://www.bing.com/th?id=OHR.LondonNYE_EN-US8154555850_UHD.jpg",
-  "sha256": "2588445ecb69f62b35d161115f76edf71dfa4711f9f77925b1fd70fa40a3c1df",
-  "date": "2027-01-01",
-  "published_at": "2027-01-01T00:00:00+08:00",
+  "image_url": "https://www.bing.com/th?id=OHR.TreeLions_EN-US3182095366_UHD.jpg",
+  "sha256": "800a66d77c76a9e07cf2f28c283b2612a6dada6ff55784c0b9a665a8ce23f17c",
+  "date": "2027-01-02",
+  "published_at": "2027-01-02T00:00:00+08:00",
   "timezone": "Asia/Shanghai",
-  "size_bytes": 3769460,
+  "size_bytes": 3721678,
   "width": 3840,
   "height": 2160,
   "credit": "Bing Daily Wallpaper © Microsoft；此处仅存放公开链接，用于个人桌面壁纸"
